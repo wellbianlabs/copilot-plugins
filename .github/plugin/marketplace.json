@@ -434,6 +434,27 @@
         "xpp"
       ],
       "license": "MIT"
+    },
+    {
+      "name": "worldweatherlive",
+      "source": {
+        "source": "github",
+        "repo": "wellbianlabs/worldweatherlive-mcp"
+      },
+      "description": "Compare current weather estimates at public locations with nearby station readings, report times, and signed temperature differences.",
+      "author": {
+        "name": "Wellbian Labs",
+        "url": "https://worldweatherlive.io/"
+      },
+      "homepage": "https://worldweatherlive.io/agents.html",
+      "repository": "https://github.com/wellbianlabs/worldweatherlive-mcp",
+      "keywords": [
+        "weather",
+        "observations",
+        "meteorology",
+        "metar",
+        "mcp"
+      ]
     }
   ]
 }
